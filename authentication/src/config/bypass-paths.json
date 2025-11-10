@@ -1,0 +1,19 @@
+{
+  "bypassPaths": [
+    {
+      "path": "/authen-service/auth/login",
+      "method": "POST",
+      "description": "User login endpoint"
+    },
+    {
+      "path": "/authen-service/auth/health",
+      "method": "GET",
+      "description": "Health check endpoint"
+    },
+    {
+      "path": "/test-service/province",
+      "method": "GET",
+      "description": "Get province data"
+    }
+  ]
+}
